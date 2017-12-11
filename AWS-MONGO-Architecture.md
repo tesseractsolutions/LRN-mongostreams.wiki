@@ -47,14 +47,15 @@
 |D2.xlarge    | 30.5GB|	    $0.69/hr = $496.8     |   $0.402/hr= $293.46	 |              42%            |
 
 
-|**Architecture**|
+**Architecture**
 
 ![architecture](https://github.com/tesseractsolutions/LRN-mongostreams/blob/image/architecture.png)
 
 Proposed System
 
 **Immediate Approach**
-![immediateapproach]((D:\cache\image))
+
+![immediate approach](https://github.com/tesseractsolutions/LRN-mongostreams/blob/image/immediateapproach.png)
 
 	 
 | Volumes |
@@ -114,7 +115,8 @@ Proposed System
 
 
 **Intermediate Approach**
-![intermediate approach](D:\cache\image\intermediate approach)
+
+![intermediate approach](https://github.com/tesseractsolutions/LRN-mongostreams/blob/image/intermediate approach.png)
  
 |**Volumes**|
 |  ---        | 
