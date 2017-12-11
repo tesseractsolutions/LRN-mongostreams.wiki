@@ -58,6 +58,7 @@ Proposed System
 	 
 | Volumes |
 |  ---  |  
+
 | Volume Type |	           Provisioned IOPs SSD(io1) |
 |  ---  |  ---  |
 | Volume Size |	           2.4 TB |
@@ -97,12 +98,14 @@ Proposed System
  
 | **Instance** |
 |  ---        | 
+
 | Type |  R4.2xlarge |
 |  ---        | ---   |  
 | Memory	    |  61 GB|
 
 |**Volumes**|
 |  ---        | 
+
 |             |              Type	       |            Size |
 |  ---        |   ---        |   ---        |              
 | Data	      |         Provisioned IOPs  |	    2TB  |
@@ -114,6 +117,7 @@ Proposed System
  
 |**Volumes**|
 |  ---        | 
+
 | Volume Type |	           Provisioned IOPs SSD(io1) |
 |  ---        |   ---        | 
 | Volume Size	       |    3.8 TB |
@@ -125,6 +129,7 @@ Proposed System
 
 |**Instances**|
 |  ---        | 
+
 | Instance Type	| RAM	| Cost per month(on-demand) |	Cost/month(no upfront cost) (Reserved for 1Year)|   	Saving over on-demand in (%) |
 |  ---        |   ---        |   ---        |   ---        |   ---        |                                  
 | R4.xlarge |     30 GB |	    $0.266/hr= $192.52	   |         $0.168/hr= $122.64	   |                 37% |
@@ -150,12 +155,14 @@ Volumes and Instances specification
  
 |**Instance**|
 |  ---        | 
+
 | Type	 | R4.xlarge |
 |  ---        |   ---        | 
 | Memory |	 30 GB / Instance |
 
 |**Volumes**|
 |  ---        | 
+
 |	      |                     Type	    |              Size |
 |  ---        |   ---        |   ---        | 
 | Data       |               	Provisioned IOPs |	1TB / volume |
@@ -168,12 +175,14 @@ Volumes and Instances specification
  
 | Instance |
 |  ---        | 
+
 | Type	     | R4.2xlarge |
 |  ---        |  ---        | 
 | Memory |	 30 GB / Instance |
 
 | Volumes |
 |  ---        | 
+
 |	      |                     Type	        |           Size |
 |  ---        |   ---        |   ---        | 
 | Data	                   |      Provisioned IOPs |	2TB / volume |
