@@ -48,7 +48,7 @@
 
 
 **Architecture**
-![architecture](D:\cache\image)	 
+![architecture](https://github.com/tesseractsolutions/LRN-mongostreams/blob/image/architecture.png)
 
 Proposed System
 
