@@ -7,7 +7,7 @@ Most file systems maintain a metadata like last time file was accessed. This may
 
 To disable the writing of access times, you need to mount the file systems with noatime option. To mount an already mounted file system with noatime option, do the following.
 
-Mount /mountpoint -o remount, noatime 
+# Mount /mountpoint -o remount, noatime 
 
 
 **2) Transparent Huge Page:**
@@ -24,13 +24,13 @@ Swap space in Linux is used when the amount of physical memory (RAM) is full. If
 
 How to add swap memory?
 
-sudo dd if=/dev/zero of=/swapfile bs=1024 count=512k(assuming /  partition has enough space)
+# sudo dd if=/dev/zero of=/swapfile bs=1024 count=512k(assuming /  partition has enough space)
 
-mkswap  /swapfile
+# mkswap  /swapfile
 
-chmod 600 /swapfile
+# chmod 600 /swapfile
 
-swapon /swapfile 
+# swapon /swapfile 
 
 
 **4) Dirty Page ratio:** This is set to optimal value i.e. between 5 – 15
@@ -40,8 +40,8 @@ The “dirty_ratio” is the percentage of total system memory that can hold dir
 
 You can set this by adding the following lines to “/etc/sysctl.conf”:
 
-vm.dirty_ratio = 15 
-vm.dirty_background_ratio = 5 
+# vm.dirty_ratio = 15 
+# vm.dirty_background_ratio = 5 
 
 
 
@@ -52,9 +52,9 @@ vm.dirty_background_ratio = 5
 
 How to set?
 
-Open /etc/Sysctl.conf
+# Open /etc/Sysctl.conf
 
-Set vm.swapiness = 1 
+# Set vm.swapiness = 1 
 
 
 **6) ULimit:**
@@ -62,7 +62,7 @@ Set vm.swapiness = 1
 Most UNIX-like operating systems, including Linux and macOS, provide ways to limit and control the usage of system resources such as threads, files, and network connections on a per-process and per-user basis. These “ulimits” prevent single users from using too many system resources. Sometimes, these limits have low default values that can cause a number of issues in the normal MongoDB operation.
 
 
-echo "ulimit -n 10240">> /etc/bashrc 
+# echo "ulimit -n 10240">> /etc/bashrc 
 
 
 
