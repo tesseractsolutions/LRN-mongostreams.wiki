@@ -33,7 +33,8 @@ mkswap  /swapfile
 
 chmod 600 /swapfile
 
-swapon /swapfile
+swapon /swapfile |
+| :-----   |
 
 **4) Dirty Page ratio:** This is set to optimal value i.e. between 5 – 15
 
