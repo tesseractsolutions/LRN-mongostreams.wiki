@@ -4,9 +4,9 @@
 	 
 ![mongodump](https://github.com/tesseractsolutions/LRN-mongostreams/blob/image/mongodump.png)
 
-This backup data is present in the following location
+**This backup data is present in the following location**
 
-/var/lib/mongo/dump/
+**/var/lib/mongo/dump/**
 
 ### Step2 - Now to migrate mongodb version from 3.4 to 3.6 you have to stop mongodb server.
 
@@ -55,11 +55,11 @@ This backup data is present in the following location
 
 ![mongo-org](https://github.com/tesseractsolutions/LRN-mongostreams/blob/image/mongo-org.png)	
        
-Type “y” and press enter
+**Type “y” and press enter**
 
 ![mongo-y](https://github.com/tesseractsolutions/LRN-mongostreams/blob/image/mongo-org-y.png)
  
-Now again start mongod service using following command
+**Now again start mongod service using following command**
 
 **$ sudo service mongod restart**
 
@@ -79,11 +79,11 @@ Now again start mongod service using following command
 
 ![mongrestore](https://github.com/tesseractsolutions/LRN-mongostreams/blob/image/mongorestore.png)
 
-Now you can see your database and collections in new mongo server.
+**Now you can see your database and collections in new mongo server.**
 
 ![mongo-db](https://github.com/tesseractsolutions/LRN-mongostreams/blob/image/mongo-db.png)
  
-Like this you can migrate from one mongdb version to another version.
+**Like this you can migrate from one mongdb version to another version.**
 
 
 
