@@ -26,29 +26,28 @@
 
 **Current System**
 
-|Volumes|
+| Volumes |
 |  ---  |
 
 | Volume Type | General Purpose(GP2) SSD |
 |  ---      | ---  |
-|Volume Size|	          3 TB |
+| Volume Size |	          3 TB |
 |  ---      | ---  |
-|Max. IOPS/Volume|	  10000 |
+| Max. IOPS/Volume |	  10000 |
 |  ---      | ---  | 
-|Max. Throughput/volume |  160 MB/s|
+| Max. Throughput/volume |  160 MB/s |
 |  ---      | ---  |
-|Max IOPs/Instance|	  80000|
+| Max IOPs/Instance | 80000 |
 |  ---      | ---  |
-|Max.Throughput/Instance|  1750 MB/s|
+| Max.Throughput/Instance |  1750 MB/s |
 |  ---      | ---  |
-|Cost per GB-month|	  $0.1|
+| Cost per GB-month |	  $0.1 |
 |  ---      | ---  |
 
 |Instances|
-|  ---        | ---   |          ---              |            ---               |           ---               |
+|  ---  | 
 
-|Instance Type|  RAM  |  Cost per month(on-demand)|  Cost/month(no upfront cost) | Saving over on-demand in (%)|
-                                                  |  (Reserved for 1Year)	 |
+|Instance Type|  RAM  |  Cost per month(on-demand)|  Cost/month(no upfront cost)(Reserved for 1Year) | Saving over on-demand in (%)|
 |  ---        | ---   |          ---              |            ---               |           ---               | 
 |D2.xlarge    | 30.5GB|	    $0.69/hr = $496.8     |   $0.402/hr= $293.46	 |              42%            |
 |  ---        | ---   |          ---              |            ---               |           ---               |
