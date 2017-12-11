@@ -45,7 +45,6 @@
 |Instance Type|  RAM  |  Cost per month(on-demand)|  Cost/month(no upfront cost)(Reserved for 1Year) | Saving over on-demand in (%)|
 |  ---        | ---   |          ---              |            ---               |           ---               | 
 |D2.xlarge    | 30.5GB|	    $0.69/hr = $496.8     |   $0.402/hr= $293.46	 |              42%            |
-|  ---        | ---   |          ---              |            ---               |           ---               |
 
 
 **Architecture**
@@ -58,8 +57,9 @@ Proposed System
 
 	 
 | Volumes |
-|  ---  |  ---  |
+|  ---  |  
 | Volume Type |	           Provisioned IOPs SSD(io1) |
+|  ---  |  ---  |
 | Volume Size |	           2.4 TB |
 | Max. IOPS/Volume |	   20000 |
 | Max. Throughput/volume | 320 MB/s |
@@ -68,10 +68,12 @@ Proposed System
 |Cost per(GB-month) |	   $1.25 + 0.065/IOPs-month |
 |  ---  |  ---  |
 
-**Instances**
-Instance Type	RAM	Cost per month(on-demand)	Cost/month(no upfront cost)   Saving over on-demand in (%)
-                                                           (Reserved for 1Year)	
-R4.2xlarge     61 GB	 $0.532/hr= $383.04	           $0.336/hr= $241.92	                37%
+| Instances |
+|  ---  |
+
+| Instance Type |  RAM | Cost per month(on-demand) | Cost/month(no upfront cost)(Reserved for 1Year) |   Saving over on-demand in (%) |
+|  ---        | ---   |          ---              |            ---               |           ---               |                                                          
+| R4.2xlarge |  61 GB |	 $0.532/hr= $383.04	 |          $0.336/hr= $241.92	 |               37%      |
 
 
 
@@ -93,37 +95,39 @@ R4.2xlarge     61 GB	 $0.532/hr= $383.04	           $0.336/hr= $241.92	         
 
 **Volumes and Instances specification**
  
-**Instance**
+| **Instance** |
+|  ---        | 
+| Type |  R4.2xlarge |
+|  ---        | ---   |  
+| Memory	    |  61 GB|
 
-Type	      R4.2xlarge
-Memory	      61 GB
-
-**Volumes**
-                           Type	                   Size              
-Data	               Provisioned IOPs 	    2TB 
-Vol 2 & Vol 3 
-(Logs & Journal)	 GP2	                 100 GB / volume
+|**Volumes**|
+|  ---        | 
+|             |              Type	       |            Size |
+|  ---        |   ---        |   ---        |              
+| Data	      |         Provisioned IOPs  |	    2TB  |
+| Vol 2 & Vol 3 (Logs & Journal) |	 GP2	      |           100 GB / volume |
 
 
 **Intermediate Approach**
 ![intermediate approach](D:\cache\image)
  
-**Volumes**
+|**Volumes**|
+|  ---        | 
+| Volume Type |	           Provisioned IOPs SSD(io1) |
+|  ---        |   ---        | 
+| Volume Size	       |    3.8 TB |
+| Max. IOPS/Volume	|   20000 |
+| Max. Throughput/volume |	   320 MB/s |
+| Max IOPs/Instance	  | 80000 |
+| Max. Throughput/Instance |  1750 MB/s |
+| Cost per GB-month |	          $1.25 + 0.065/IOPs-month |
 
-Volume Type	           Provisioned IOPs SSD(io1)
-Volume Size	           3.8 TB
-Max. IOPS/Volume	   20000
-Max. Throughput/volume	   320 MB/s
-Max IOPs/Instance	   80000
-Max. Throughput/Instance   1750 MB/s
-Cost per 
-GB-month	           $1.25 + 0.065/IOPs-month
-
-**Instances**
-
-Instance Type	RAM	Cost per month(on-demand)	Cost/month(no upfront cost)    	Saving over on-demand in (%)
-                                                           (Reserved for 1Year)
-R4.xlarge      30 GB	    $0.266/hr= $192.52	            $0.168/hr= $122.64	                    37%
+|**Instances**|
+|  ---        | 
+| Instance Type	| RAM	| Cost per month(on-demand) |	Cost/month(no upfront cost) (Reserved for 1Year)|   	Saving over on-demand in (%) |
+|  ---        |   ---        |   ---        |   ---        |   ---        |                                  
+| R4.xlarge |     30 GB |	    $0.266/hr= $192.52	   |         $0.168/hr= $122.64	   |                 37% |
 
 
 
@@ -144,30 +148,36 @@ R4.xlarge      30 GB	    $0.266/hr= $192.52	            $0.168/hr= $122.64	     
 7)	Replace Mongoose with MongoDB native driver to connect to MongoDB to speed up the process
 Volumes and Instances specification
  
-**Instance**
+|**Instance**|
+|  ---        | 
+| Type	 | R4.xlarge |
+|  ---        |   ---        | 
+| Memory |	 30 GB / Instance |
 
-Type	 R4.xlarge
-Memory	 30 GB / Instance
-
-**Volumes**
-	                           Type	                  Size
-Data                      	Provisioned IOPs 	1TB / volume
-Vol 2 & Vol 3 (Logs & Journal)	GP2	              100 GB / volume
+|**Volumes**|
+|  ---        | 
+|	      |                     Type	    |              Size |
+|  ---        |   ---        |   ---        | 
+| Data       |               	Provisioned IOPs |	1TB / volume |
+|Vol 2 & Vol 3 (Logs & Journal)	GP2	          |    100 GB / volume |
 
 **Futuristic Approach**
  
 
 **Volumes and Instances specification**
  
-Instance
+| Instance |
+|  ---        | 
+| Type	     | R4.2xlarge |
+|  ---        |  ---        | 
+| Memory |	 30 GB / Instance |
 
-Type	      R4.2xlarge
-Memory	      30 GB / Instance
-
-Volumes
-	                           Type	                   Size
-Data	                         Provisioned IOPs 	2TB / volume
-Vol 2 & Vol 3 (Logs & Journal)	    GP2	                100 GB / volume
+| Volumes |
+|  ---        | 
+|	      |                     Type	        |           Size |
+|  ---        |   ---        |   ---        | 
+| Data	                   |      Provisioned IOPs |	2TB / volume |
+| Vol 2 & Vol 3 (Logs & Journal)	|    GP2	 |               100 GB / volume |
 
 
 **Annexure**
