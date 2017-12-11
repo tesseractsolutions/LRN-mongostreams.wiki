@@ -26,14 +26,23 @@
 
 **Current System**
 
-Volumes
-Volume Type	          General Purpose(GP2) SSD
-Volume Size	          3 TB
-Max. IOPS/Volume	  10000
-Max. Throughput/volume	  160 MB/s
-Max IOPs/Instance	  80000
-Max. Throughput/Instance  1750 MB/s
-Cost per GB-month	  $0.1
+|Volumes|
+|  ---  |
+
+|Volume Type|General Purpose(GP2) SSD|
+|  ---      | ---  |
+|Volume Size|	          3 TB |
+|  ---  |  ---  |
+|Max. IOPS/Volume|	  10000 | 
+|  ---      | ---  |
+|Max. Throughput/volume |  160 MB/s|
+|  ---      | ---  |
+|Max IOPs/Instance|	  80000|
+|  ---      | ---  |
+|Max.Throughput/Instance|  1750 MB/s|
+|  ---      | ---  |
+|Cost per GB-month|	  $0.1|
+|  ---      | ---  |
 
 Instances
 Instance Type  RAM     Cost per month(on-demand)  Cost/month(no upfront cost)  Saving over on-demand in (%)
@@ -43,11 +52,12 @@ D2.xlarge     30.5GB	$0.69/hr = $496.8	   $0.402/hr= $293.46	              42%
 
 
 **Architecture**
-	 
+![architecture](D:\cache\image)	 
 
 Proposed System
 
 Immediate Approach
+![immediateapproach]((D:\cache\image))
 
 	 
 **Volumes**
@@ -98,6 +108,7 @@ Vol 2 & Vol 3
 
 
 **Intermediate Approach**
+![intermediate approach](D:\cache\image)
  
 **Volumes**
 
