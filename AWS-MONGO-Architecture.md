@@ -1,4 +1,4 @@
-****Contents****
+### Contents
 
 * Current System	
 * Volumes	
@@ -24,7 +24,7 @@
 * Reserved Instance Price link	
 * MongoDB Performance	
 
-**Current System**
+### Current System
 
 | Volumes |
 |  ---  |
@@ -51,7 +51,7 @@
 
 ![architecture](https://github.com/tesseractsolutions/LRN-mongostreams/blob/image/architecture.png)
 
-****Proposed System****
+### Proposed System
 
 **Immediate Approach**
 
@@ -69,7 +69,6 @@
 | Max IOPs/Instance |	   80000 |
 | Max. Throughput/Instance |   1750 MB/s |
 |Cost per(GB-month) |	   $1.25 + 0.065/IOPs-month |
-|  ---  |  ---  |
 
 | Instances |
 |  ---  |
@@ -96,7 +95,7 @@
 6)	Initiate a data backup Process from secondary instance.
 7)	Replace Mongoose with MongoDB native driver to connect to MongoDB to speed up the process
 
-****Volumes and Instances specification****
+### Volumes and Instances specification
  
 | **Instance** |
 |  ---        | 
@@ -155,7 +154,7 @@
 6)	Configuring config server
 7)	Replace Mongoose with MongoDB native driver to connect to MongoDB to speed up the process
 
-****Volumes and Instances specification****
+### Volumes and Instances specification
  
 |**Instance**|
 |  ---        | 
@@ -176,7 +175,7 @@
 
 ![Futuristic](https://github.com/tesseractsolutions/LRN-mongostreams/blob/image/futuristic.png) 
 
-****Volumes and Instances specification****
+### Volumes and Instances specification
  
 | Instance |
 |  ---        | 
@@ -194,7 +193,7 @@
 | Vol 2 & Vol 3 (Logs & Journal)	|    GP2	 |               100 GB / volume |
 
 
-****Annexure****
+### Annexure
 
 **On-demand instance price link**
 
