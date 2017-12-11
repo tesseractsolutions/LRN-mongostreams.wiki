@@ -51,7 +51,7 @@
 
 ![architecture](https://github.com/tesseractsolutions/LRN-mongostreams/blob/image/architecture.png)
 
-Proposed System
+****Proposed System****
 
 **Immediate Approach**
 
@@ -116,8 +116,8 @@ Proposed System
 
 **Intermediate Approach**
 
-![intermediate approach](https://github.com/tesseractsolutions/LRN-mongostreams/blob/image/intermediate approach.png)
- 
+![intermediate approach](https://github.com/tesseractsolutions/LRN-mongostreams/blob/image/intermediateapproach.png)
+
 |**Volumes**|
 |  ---        | 
 
@@ -144,7 +144,7 @@ Proposed System
 2)	High memory provides high throughput of data.
 3)	Separating data, logs and journal improves the disk level performance.
 4)	Sharding divides the data set and distributes the data over multiple servers. These multiple servers are known as shards. Sharding distributes data over multiple shards so it reduces the number of operations for each shard. Each shard processes fewer operations since the size of the cluster is increased and as a result the cluster can increase capacity and throughput.
-5)	Replace Mongoose with MongoDB native driver to connect to MongoDB to speed up the process
+5)Replace Mongoose with MongoDB native driver to connect to MongoDB to speed up the process
 
 **Efforts**
 1)	Create 3 EC2 instances with 3 volumes each. One as a primary instance and two as sharded instances. Specification for the same is given below.
@@ -173,7 +173,8 @@ Proposed System
 |Vol 2 & Vol 3 (Logs & Journal)	GP2	          |    100 GB / volume |
 
 **Futuristic Approach**
- 
+
+![Futuristic](https://github.com/tesseractsolutions/LRN-mongostreams/blob/image/futuristic.png) 
 
 ****Volumes and Instances specification****
  
