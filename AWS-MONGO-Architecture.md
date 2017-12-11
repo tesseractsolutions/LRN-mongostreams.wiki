@@ -28,6 +28,7 @@
 
 |Volumes|
 |  ---  |
+
 |Volume Type|General Purpose(GP2) SSD|
 |  ---      | ---  |
 |Volume Size|	          3 TB |
@@ -41,14 +42,16 @@
 |Max.Throughput/Instance|  1750 MB/s|
 |  ---      | ---  |
 |Cost per GB-month|	  $0.1|
+|  ---      | ---  |
 
 |Instances|
-|  ---      | ---  |
-|Instance Type|  RAM  |  Cost per month(on-demand)|  Cost/month(no upfront cost) | Saving over on-demand in (%)|
-                                                     (Reserved for 1Year)	
-|  ---      | ---  |  ---   |  ---  |   ---   | 
-|D2.xlarge|     30.5GB|	$0.69/hr = $496.8|	   $0.402/hr= $293.46	|              42%  |
+|  ---      |
 
+|Instance Type|  RAM  |  Cost per month(on-demand)|  Cost/month(no upfront cost) | Saving over on-demand in (%)|
+                                                  |  (Reserved for 1Year)	 |
+|  ---        | ---   |          ---              |            ---               |           ---               | 
+|D2.xlarge    | 30.5GB|	    $0.69/hr = $496.8     |   $0.402/hr= $293.46	 |              42%            |
+|  ---        | ---   |          ---              |            ---               |           ---               |
 
 
 **Architecture**
