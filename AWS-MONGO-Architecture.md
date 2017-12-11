@@ -53,19 +53,20 @@
 
 Proposed System
 
-Immediate Approach
+**Immediate Approach**
 ![immediateapproach]((D:\cache\image))
 
 	 
-**Volumes**
-Volume Type	           Provisioned IOPs SSD(io1)
-Volume Size	           2.4 TB
-Max. IOPS/Volume	   20000
-Max. Throughput/volume	   320 MB/s
-Max IOPs/Instance	   80000
-Max. Throughput/Instance   1750 MB/s
-Cost per 
-GB-month	           $1.25 + 0.065/IOPs-month
+| Volumes |
+|  ---  |
+| Volume Type |	           Provisioned IOPs SSD(io1) |
+| Volume Size |	           2.4 TB |
+| Max. IOPS/Volume |	   20000 |
+| Max. Throughput/volume | 320 MB/s |
+| Max IOPs/Instance |	   80000 |
+| Max. Throughput/Instance |   1750 MB/s |
+|Cost per(GB-month) |	   $1.25 + 0.065/IOPs-month |
+|  ---  |  ---  |
 
 **Instances**
 Instance Type	RAM	Cost per month(on-demand)	Cost/month(no upfront cost)   Saving over on-demand in (%)
