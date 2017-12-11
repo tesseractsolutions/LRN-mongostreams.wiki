@@ -1,4 +1,4 @@
-********O/S Settings********
+### O/S Settings
 
 **1) Access Time:**
 
@@ -27,11 +27,10 @@ How to disable?
 
 How to add swap memory?
 
-|"sudo dd if=/dev/zero of=/swapfile bs=1024 count=512k(assuming /  partition has enough space)
+sudo dd if=/dev/zero of=/swapfile bs=1024 count=512k(assuming /  partition has enough space)
 mkswap  /swapfile
 chmod 600 /swapfile
-swapon /swapfile" |
-| :-----   |
+swapon /swapfile
 
 **4) Dirty Page ratio:** This is set to optimal value i.e. between 5 – 15
 
