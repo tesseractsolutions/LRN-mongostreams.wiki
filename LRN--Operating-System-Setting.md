@@ -7,7 +7,7 @@ Most file systems maintain a metadata like last time file was accessed. This may
 
 To disable the writing of access times, you need to mount the file systems with noatime option. To mount an already mounted file system with noatime option, do the following.
 
-**Mount /mountpoint -o remount, noatime **
+####Mount /mountpoint -o remount, noatime
 
 
 ### 2) Transparent Huge Page:
