@@ -58,7 +58,7 @@ Proposed System
 
 	 
 | Volumes |
-|  ---  |
+|  ---  |  ---  |
 | Volume Type |	           Provisioned IOPs SSD(io1) |
 | Volume Size |	           2.4 TB |
 | Max. IOPS/Volume |	   20000 |
