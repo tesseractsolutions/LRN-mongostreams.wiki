@@ -7,7 +7,7 @@ Most file systems maintain a metadata like last time file was accessed. This may
 
 To disable the writing of access times, you need to mount the file systems with noatime option. To mount an already mounted file system with noatime option, do the following.
 
-###Mount /mountpoint -o remount, noatime
+**Mount /mountpoint -o remount, noatime**
 
 
 ### 2) Transparent Huge Page:
@@ -30,18 +30,20 @@ How to add swap memory?
 
 **chmod 600 /swapfile**
 
-**swapon /swapfile **
+**swapon /swapfile**
 
 
-### 4) Dirty Page ratio: This is set to optimal value i.e. between 5 – 15
+### 4) Dirty Page ratio: 
+This is set to optimal value i.e. between 5 – 15
 
 Any file is opened initially gets saved into cache. This page is called as a dirty page as it is not saved to disk.
 The “dirty_ratio” is the percentage of total system memory that can hold dirty pages. The default on most Linux hosts is between 20-30%. When you exceed the limit the dirty pages are committed to disk, creating a small pause. To avoid this hard pause there is a second ratio: “dirty_background_ratio” (default 10-15%) which tells the kernel to start flushing dirty pages to disk in the background without any pause.20-30% is a good general default for “dirty_ratio”, but on large-memory database servers this can be a lot of memory.
 
 You can set this by adding the following lines to “/etc/sysctl.conf”:
 
-**vm.dirty_ratio = 15** 
-**vm.dirty_background_ratio = 5 **
+**vm.dirty_ratio = 15**
+
+**vm.dirty_background_ratio = 5**
 
 
 
@@ -54,7 +56,7 @@ How to set?
 
 **Open /etc/Sysctl.conf**
 
-**Set vm.swapiness = 1 **
+**Set vm.swapiness = 1**
 
 
 ### 6) ULimit:
@@ -62,7 +64,7 @@ How to set?
 Most UNIX-like operating systems, including Linux and macOS, provide ways to limit and control the usage of system resources such as threads, files, and network connections on a per-process and per-user basis. These “ulimits” prevent single users from using too many system resources. Sometimes, these limits have low default values that can cause a number of issues in the normal MongoDB operation.
 
 
-**echo "ulimit -n 10240">> /etc/bashrc **
+**echo "ulimit -n 10240">> /etc/bashrc**
 
 
 
