@@ -29,7 +29,7 @@
 |Volumes|
 |  ---  |
 
-|Volume Type|General Purpose(GP2) SSD|
+| Volume Type | General Purpose(GP2) SSD |
 |  ---      | ---  |
 |Volume Size|	          3 TB |
 |  ---      | ---  |
@@ -45,7 +45,7 @@
 |  ---      | ---  |
 
 |Instances|
-|  ---      |
+|  ---        | ---   |          ---              |            ---               |           ---               |
 
 |Instance Type|  RAM  |  Cost per month(on-demand)|  Cost/month(no upfront cost) | Saving over on-demand in (%)|
                                                   |  (Reserved for 1Year)	 |
