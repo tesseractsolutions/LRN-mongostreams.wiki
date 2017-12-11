@@ -1,4 +1,4 @@
-**Contents**
+****Contents****
 
 * Current System	
 * Volumes	
@@ -94,7 +94,7 @@ Proposed System
 6)	Initiate a data backup Process from secondary instance.
 7)	Replace Mongoose with MongoDB native driver to connect to MongoDB to speed up the process
 
-**Volumes and Instances specification**
+****Volumes and Instances specification****
  
 | **Instance** |
 |  ---        | 
@@ -113,7 +113,7 @@ Proposed System
 
 
 **Intermediate Approach**
-![intermediate approach](D:\cache\image)
+![intermediate approach](D:\cache\image\intermediate approach)
  
 |**Volumes**|
 |  ---        | 
@@ -151,7 +151,8 @@ Proposed System
 5)	Separating data, logs and journal on separate volumes on primary node.
 6)	Configuring config server
 7)	Replace Mongoose with MongoDB native driver to connect to MongoDB to speed up the process
-Volumes and Instances specification
+
+****Volumes and Instances specification****
  
 |**Instance**|
 |  ---        | 
@@ -171,7 +172,7 @@ Volumes and Instances specification
 **Futuristic Approach**
  
 
-**Volumes and Instances specification**
+****Volumes and Instances specification****
  
 | Instance |
 |  ---        | 
@@ -189,12 +190,18 @@ Volumes and Instances specification
 | Vol 2 & Vol 3 (Logs & Journal)	|    GP2	 |               100 GB / volume |
 
 
-**Annexure**
-On-demand instance price link
+****Annexure****
+
+**On-demand instance price link**
+
 https://aws.amazon.com/ec2/pricing/on-demand/
 https://aws.amazon.com/blogs/aws/amazon-ec2-new-i2-instance-type-available-now/
-Reserved Instance Price link
+
+**Reserved Instance Price link**
+
 https://aws.amazon.com/ec2/pricing/reserved-instances/pricing/
-	MongoDB Performance
+
+**MongoDB Performance**
+
 https://www.mongodb.com/blog/post/maximizing-mongodb-performance-on-aws
 
