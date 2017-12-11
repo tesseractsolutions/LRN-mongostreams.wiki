@@ -27,7 +27,7 @@ How to disable?
 
 How to add swap memory?
 
-sudo dd if=/dev/zero of=/swapfile bs=1024 count=512k(assuming /  partition has enough space)
+|sudo dd if=/dev/zero of=/swapfile bs=1024 count=512k(assuming /  partition has enough space)
 
 mkswap  /swapfile
 
@@ -37,28 +37,27 @@ swapon /swapfile
 
 **4) Dirty Page ratio:** This is set to optimal value i.e. between 5 – 15
 
-|Any file is opened initially gets saved into cache. This page is called as a dirty page as it is not saved to disk.
-The “dirty_ratio” is the percentage of total system memory that can hold dirty pages. The default on most Linux hosts is between 20-30%. When you exceed the limit the dirty pages are committed to disk, creating a small pause. To avoid this hard pause there is a second ratio: “dirty_background_ratio” (default 10-15%) which tells the kernel to start flushing dirty pages to disk in the background without any pause.
-20-30% is a good general default for “dirty_ratio”, but on large-memory database servers this can be a lot of memory.|
+| Any file is opened initially gets saved into cache. This page is called as a dirty page as it is not saved to disk.
+The “dirty_ratio” is the percentage of total system memory that can hold dirty pages. The default on most Linux hosts is between 20-30%. When you exceed the limit the dirty pages are committed to disk, creating a small pause. To avoid this hard pause there is a second ratio: “dirty_background_ratio” (default 10-15%) which tells the kernel to start flushing dirty pages to disk in the background without any pause.20-30% is a good general default for “dirty_ratio”, but on large-memory database servers this can be a lot of memory. |
 | :-----   |
 
 You can set this by adding the following lines to “/etc/sysctl.conf”:
 
-| vm.dirty_ratio = 15
+| vm.dirty_ratio = 15 
 vm.dirty_background_ratio = 5 |
 | :-----   |
 
 
 **5) Swapiness:**
 
-| “Swappiness” is a Linux kernel setting that influences the behavior of the Virtual Memory manager when it needs to allocate a swap, ranging from 0-100. A setting of “0” tells the kernel to swap only to avoid out-of-memory problems. A setting of 100 tells it to swap aggressively to disk. The Linux default is usually 60, which is not ideal for database usage.
-Recommended setting is 1.|
+| “Swappiness” is a Linux kernel setting that influences the behavior of the Virtual Memory manager when it needs to allocate a swap, ranging from 0-100. A setting of “0” tells the kernel to swap only to avoid out-of-memory problems. A setting of 100 tells it to swap aggressively to disk. The Linux default is usually 60, which is not ideal for database usage.Recommended setting is 1. |
 | :-----   |
 
 How to set?
 
-|Open /etc/Sysctl.conf
-Set vm.swapiness = 1|
+| Open /etc/Sysctl.conf
+
+Set vm.swapiness = 1 |
 | :-----   |
 
 **6) ULimit:**
